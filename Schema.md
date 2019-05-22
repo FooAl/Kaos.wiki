@@ -12,7 +12,7 @@ users
 </tbody>
 </table>
 
-servers
+
 <table>
 <thead>
 <tr>
