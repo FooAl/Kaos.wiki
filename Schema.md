@@ -109,6 +109,10 @@
 <td>not null, indexed</td>
 </tr>
 <tr>
+<td>server_admin</td>
+<td>integer</td>
+<td>not null, indexed, foreign key</td>
+<tr>
 <td>public</td>
 <td>boolean</td>
 <td>not_null</td>
