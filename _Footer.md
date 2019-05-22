@@ -1,1 +1,0 @@
-[Return Home](https://github.com/FooAl/Kaos/wiki)
