@@ -1,4 +1,4 @@
-users
+**users**
 <table>
 <thead>
 <tr>
@@ -8,11 +8,45 @@ users
 </tr>
 </thead>
 <tbody>
-
+<tr>
+<td>id</td>
+<td>integer</td>
+<td>not null, primary key</td>
+</tr>
+<tr>
+<td>username</td>
+<td>string</td>
+<td>not null, indexed, unique</td>
+</tr>
+<tr>
+<td>email</td>
+<td>string</td>
+<td>not null, indexed, unique</td>
+</tr>
+<tr>
+<td>password_digest</td>
+<td>string</td>
+<td>not null</td>
+</tr>
+<tr>
+<td>session_token</td>
+<td>string</td>
+<td>not_null, indexed, unique</td>
+</tr>
+<tr>
+<td>created_at</td>
+<td>datetime</td>
+<td>not_null</td>
+</tr>
+<tr>
+<td>updated_at</td>
+<td>datetime</td>
+<td>not_null</td>
+</tr>
 </tbody>
 </table>
 
-
+**messages**
 <table>
 <thead>
 <tr>
@@ -22,44 +56,34 @@ users
 </tr>
 </thead>
 <tbody>
-
-</tbody>
-
-channels
-<table>
-<thead>
 <tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
+<td>id</td>
+<td>integer</td>
+<td>not null, primary key</td>
 </tr>
-</thead>
-<tbody>
-
-</tbody>
-
-chat
-<table>
-<thead>
 <tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
+<td>content</td>
+<td>string</td>
+<td>not null</td>
 </tr>
-</thead>
-<tbody>
-
-</tbody>
-
-message
-<table>
-<thead>
 <tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
+<td>user_id</td>
+<td>integer</td>
+<td>not_null, indexed, foreign key</td>
 </tr>
-</thead>
-<tbody>
-
+<tr>
+<td>channel_id</td>
+<td>integer</td>
+<td>not_null, indexed, foreign key</td>
+<tr>
+<td>created_at</td>
+<td>datetime</td>
+<td>not_null</td>
+</tr>
+<tr>
+<td>updated_at</td>
+<td>datetime</td>
+<td>not_null</td>
+</tr>
 </tbody>
+</table>
