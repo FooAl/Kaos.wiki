@@ -115,7 +115,7 @@
 <tr>
 <td>public</td>
 <td>boolean</td>
-<td>not_null</td>
+<td>not_null, default: true</td>
 </tr>
 <tr>
 <td>created_at</td>
