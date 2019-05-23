@@ -1,245 +1,102 @@
 **users**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>username</td>
-<td>string</td>
-<td>not null, indexed, unique</td>
-</tr>
-<tr>
-<td>email</td>
-<td>string</td>
-<td>not null, indexed, unique</td>
-</tr>
-<tr>
-<td>password_digest</td>
-<td>string</td>
-<td>not null</td>
-</tr>
-<tr>
-<td>session_token</td>
-<td>string</td>
-<td>not_null, indexed, unique</td>
-</tr>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|discord_username|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|profile_icon_url|string| |
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
+
+**user_nickname_link**
+
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|nickname|string|not null|
+|user_id|integer|not null, indexed, foreign key|
+|server_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
 
 **messages**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>content</td>
-<td>string</td>
-<td>not null</td>
-</tr>
-<tr>
-<td>user_id</td>
-<td>integer</td>
-<td>not_null, indexed, foreign key</td>
-</tr>
-<tr>
-<td>channel_id</td>
-<td>integer</td>
-<td>not_null, indexed, foreign key</td>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|discord_username|string|not null, indexed, unique|
+|content|string|not null|
+|user_id|integer|not null, indexed, foreign key|
+|channel_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
 
 **server**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>server_name</td>
-<td>string</td>
-<td>not null, indexed</td>
-</tr>
-<tr>
-<td>server_admin</td>
-<td>integer</td>
-<td>not null, indexed, foreign key</td>
-<tr>
-<td>public</td>
-<td>boolean</td>
-<td>not_null, default: true</td>
-</tr>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|server_name|string|not null, indexed|
+|server_admin_id|integer|not null, indexed, foreign key|
+|public|boolean|not null, default: true|
+|channel_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
 
 **channel**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>channel_name</td>
-<td>string</td>
-<td>not null, indexed</td>
-</tr>
-<td>server_id</td>
-<td>integer</td>
-<td>not_null, indexed, foreign_key</td>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|channel_name|string|not null, indexed|
+|server_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
+**role**
+
+|column name|data type| details|
+|--|--|--|
+|id|integer|not null, primary key|
+|role_name|string|not null, indexed|
+|role_permissions|array| |
+|server_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+**user_role_link**
+|column name|data type| details|
+|--|--|--|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, foreign key|
+|role_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 **user_server_link**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>user_id</td>
-<td>integer</td>
-<td>not null, indexed, foreign_key</td>
-</tr>
-<tr>
-<td>server_id</td>
-<td>integer</td>
-<td>not null, indexed, foreign_key</td>
-</tr>
-</tr>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, foreign key|
+|server_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
+
 
 **friends_link**
-<table>
-<thead>
-<tr>
-<th>column name</th>
-<th>data type</th>
-<th>details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>id</td>
-<td>integer</td>
-<td>not null, primary key</td>
-</tr>
-<tr>
-<td>user1_id</td>
-<td>integer</td>
-<td>not null, indexed, foreign_key</td>
-</tr>
-<tr>
-<td>user2_id</td>
-<td>integer</td>
-<td>not null, indexed, foreign_key</td>
-</tr>
-</tr>
-<tr>
-<td>created_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-<tr>
-<td>updated_at</td>
-<td>datetime</td>
-<td>not_null</td>
-</tr>
-</tbody>
-</table>
+
+|column name|data type|details|
+|------|---|---|
+|id|integer|not null, primary key|
+|user1_id|integer|not null, indexed, foreign key|
+|user2_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null
