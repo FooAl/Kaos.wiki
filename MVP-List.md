@@ -1,13 +1,28 @@
-1. New account creation, login and guest/demo login.
+## MVP LIST
+Kaos is a Discord clone, an application to for users to discuss and upload media in a chatroom environment.
 
-2. A production README.
+### 1. Hosting on Heroku. (05/28/2019)
 
-3. Hosting on Heroku.
+### 2. New account creation, login and guest/demo login. (05/29/2019, 2 days)
+* Users can sign in, log in, log out
+* Users can use a temporary login to use the site
+* Users can't use certain features without logging in(create servers, etc.)
 
-4. Servers that people can join.
+### 3. Live chat within channels between multiple users.
+* Multiple users can use a live-chat to communicate with each other
+* Users can edit and delete their own messages
 
-5. Channels within servers that people on the server can join.
+### 4. Servers that people can join.
+* Users can create servers
+* Users can invite other users into a server
+* Users show up on the sidebar
+* Servers show up on the left sidebar of the app
 
-6. Live chat within channels between multiple users.
+### 5. Channels within servers that people on the server can join.
+* Servers can have multiple channels
+* Channels show up on the left sidebar of servers
 
-7. Direct Messaging between users via private servers.
+### 6. Direct Messaging between users via private servers.
+* Users can message each other through direct messaging
+
+### 7. A production README. (06/06/2019)
