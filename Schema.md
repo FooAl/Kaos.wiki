@@ -15,22 +15,6 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-**user_nickname_link**
-
-|column name|data type|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|nickname|string|not null|
-|user_id|integer|not null, indexed, foreign key|
-|server_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null
-
-* `user_id` references `users`
-* index on `user_id`
-* `server_id` references `servers`
-* index on `server_id`
-
 **servers**
 
 |column name|data type|details|
@@ -113,6 +97,7 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |server_id|integer|not null, indexed, foreign key|
+|user_alias|string| |
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
