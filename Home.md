@@ -4,3 +4,5 @@ Kaos is a Discord clone, an application to for users to discuss and upload media
 [MVP List](https://github.com/FooAl/Kaos/wiki/MVP-List)
 
 [Schema](https://github.com/FooAl/Kaos/wiki/Schema)
+
+[https://github.com/FooAl/Kaos/wiki/Sample-State](Sample-State)
