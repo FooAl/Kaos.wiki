@@ -16,9 +16,6 @@
                 discord_username: "test2",
                 nickname_ID: 2,
                 profile_icon_url: "thingamajig.png",
-                messages_IDs: [2, 3],
-                role_IDs: [1],
-                friend_IDs: [1],
             }
         }
         messages:{
@@ -26,11 +23,13 @@
                 id: 1,
                 content: "something awful",
                 user_ID: 1,
+                created_at: sometime object
             },
             2: {
                 id: 2,
                 content: "that's terrible",
                 user_ID: 2,
+                created_at: sometime object
             }
             3: {
                 id: 3,
