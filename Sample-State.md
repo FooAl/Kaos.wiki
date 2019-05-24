@@ -35,11 +35,13 @@
                 id: 3,
                 content: "how can I help",
                 user_ID: 2,
+                created_at: sometime object
             }
             4: {
                 id: 4,
                 content: "it's joke",
                 user_ID: 1,
+                created_at: sometime object
             }
         }
         roles:{
@@ -59,6 +61,7 @@
                 id: 1,
                 server_name: "server"
                 channels: [1,2,3],
+                general_channel: 1,,
                 users: [1,2],
                 server_admin: 1,
             }
@@ -72,5 +75,11 @@
         }
 
     }
-
+    ui: {
+        loading: true/false
+        }
+    errors: {
+        login: ["incorrect username/password information"]
+    }
+    session:{ currentUserID: 1}
 }
