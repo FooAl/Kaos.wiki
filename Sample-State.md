@@ -12,10 +12,10 @@
                 friend_IDs: [2],
             },
             2:{
-                id: 2,
                 discord_username: "test2",
                 nickname_ID: 2,
                 profile_icon_url: "thingamajig.png",
+                role_IDs: [1],
             }
         }
         messages:{
