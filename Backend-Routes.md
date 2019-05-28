@@ -17,7 +17,7 @@
 * GET /api/servers - list of servers
 * GET /api/servers/:server_id - show a server
 * POST /api/servers - create server
-* DELETE /api/servers - delete server
+* DELETE /api/servers/:server_id - delete server
 * PATCH /api/servers/:server_id/edit - edit a server's info
 
 # channels
@@ -29,6 +29,7 @@
 
 # messages
 * GET /api/channel/:channel_id/messages - list of messages in channel
+* POST /api/channel/:channel_id/messages - create message
 * PATCH /api/message/:message_id/edit - edit message
 * DELETE /api/message/:message_id - delete message
 
