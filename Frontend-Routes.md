@@ -3,6 +3,10 @@
 The components exist like this
 * Root
   * App
+    * ServerList
+    * ChannelList
+    * Chat
+    * UserList
 
 The routes here render on the screen
 * /
