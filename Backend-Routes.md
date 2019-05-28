@@ -6,7 +6,7 @@
 # users
 * GET /api/users - user list
 * GET /api/user/:user_id - user profile
-* PATCH /api/user/:user_id - edit user profile
+* PATCH /api/user/:user_id/edit - edit user profile
 * POST /api/users - sign up
 
 # session
@@ -18,18 +18,18 @@
 * GET /api/servers/:server_id - show a server
 * POST /api/servers - create server
 * DELETE /api/servers - delete server
-* PATCH /api/servers/:server_id - edit a server's info
+* PATCH /api/servers/:server_id/edit - edit a server's info
 
 # channels
 * GET /api/server/:server_id/channels - list of channels on server
 * GET /api/server/:server_id/channel/:channel_id - render channel
-* PATCH /api/channel/:channel_id - edit channel
+* PATCH /api/channel/:channel_id/edit - edit channel
 * POST /api/server/:server_id/channels - create channel
 * DELETE /api/channel/:channel_id - delete channel
 
 # messages
 * GET /api/channel/:channel_id/messages - list of messages in channel
-* PATCH /api/message/:message_id - edit message
+* PATCH /api/message/:message_id/edit - edit message
 * DELETE /api/message/:message_id - delete message
 
 # user_server_links
@@ -45,7 +45,7 @@
 * GET /api/server/:server_id/role/:role_id - role information
 * POST /api/server/:server_id/roles - create a new role
 * DELETE /api/server/:server_id/roles - delete a role
-* PATCH /api/server/:server_id/role/:role_id - edit a role
+* PATCH /api/server/:server_id/role/:role_id/edit - edit a role
 
 
 # user_roles_links *Bonus*
