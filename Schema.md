@@ -23,6 +23,7 @@
 |server_name|string|not null, indexed|
 |server_admin_id|integer|not null, indexed, foreign key|
 |public|boolean|not null, default: true|
+|invite_key|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
