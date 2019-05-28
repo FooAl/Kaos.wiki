@@ -23,14 +23,14 @@
 # channels
 * GET /api/server/:server_id/channels - list of channels on server
 * GET /api/server/:server_id/channel/:channel_id - render channel
-* PATCH /api/server/:server_id/channel/:channel_id - edit channel
+* PATCH /api/channel/:channel_id - edit channel
 * POST /api/server/:server_id/channels - create channel
-* DELETE /api/server/:server_id/channel/:channel_id - delete channel
+* DELETE /api/channel/:channel_id - delete channel
 
 # messages
-* GET /api/server/:server_id/channel/:channel_id/messages - list of messages in channel
-* PATCH /api/server/:server_id/channel/:channel_id/message/:message_id - edit message
-* DELETE /api/server/:server_id/channel/:channel_id/message/:message_id - delete message
+* GET /api/channel/:channel_id/messages - list of messages in channel
+* PATCH /api/message/:message_id - edit message
+* DELETE /api/message/:message_id - delete message
 
 # user_server_links
 * POST /api/user_server_links - add user to server
