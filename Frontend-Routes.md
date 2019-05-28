@@ -5,6 +5,13 @@ The components exist like this
   * App
 
 The routes here render on the screen
+* /
+
+* /login
+
+* /signup
+
+* /me
 
 * /servers
   * ServerIndex
@@ -17,13 +24,6 @@ The routes here render on the screen
   * ServerUserIndex
     * ServerUserIndexItem
 
-* /servers/:server_id/channels
+* /channel/:server_id/:channel_id
   * ServerChannelIndex
     * ServerChannelIndexItem
-
-* /servers/:server_id/channel/:channel_id/messages
-  * ChannelMessageIndex
-    * ChannelMessageIndexItem
-
-* /servers/:server_id/channel/:channel_id/messages/new
-  * MessageForm
