@@ -13,7 +13,7 @@ The routes here render on the screen
 
 * /login
 
-* /signup
+* /register
 
 * /me
 
